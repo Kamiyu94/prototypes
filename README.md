@@ -1,12 +1,8 @@
-# Kris Lu — 企業 AI 導入作品集
+# Kris Lu — 個人經歷與作品集
 
-以企業 AI 導入、PMO 治理與跨部門交付定位開場，先呈現駐點經驗與治理方法，再以可操作作品提供具體實作。
+以第一人稱介紹專案管理、產品開發與 AI 應用。首頁依序呈現工作經驗、三項強項、可操作作品、帶人方式和 LinkedIn 聯絡入口。實際企業經驗與公開示範分開說明。
 
-## 閱讀流程
-
-個人定位與工作聚焦 → 精簡五項作品導覽與經驗摘要 → 大型連鎖餐飲集團駐點經驗 → 治理與執行方法 → PMO Intake／專案管理儀表板主案例 → GenBI／HR／VoxLog 作品卡 → 其他互動作品 → 管理背景 → LinkedIn 聯絡。
-
-所有既有作品仍有首頁入口：HR Service Desk、HR 平台總覽、組織圖、人才畫像，以及 GenBI Demo。VoxLog 新增獨立介紹頁與專案／安裝說明連結。線上 Demo、互動原型與桌面工具分別標示。
+首頁與六個案例共用 Kamiyu Lab 雙主題。調整頁首或插圖請修改 `scripts/identity.mjs`，配色與排版在 `assets/editorial.css`，主題偏好由 `assets/theme.js` 管理。執行建置後一併保留根目錄 HTML，讓 GitHub Pages 可以直接提供靜態頁面。互動原型保留各自的操作介面。
 
 ## 本機與輸出
 
@@ -22,11 +18,11 @@
 
 - `index.html`：首頁主敘事、經歷摘要與聯絡入口。
 - `voxlog.html`：VoxLog 桌面工具介紹、實際介面與安裝入口。
-- `assets/portfolio.css`：首頁與 VoxLog 頁的響應式排版。
+- `assets/editorial.css` 提供首頁、作品案例與列印版面。
 - `assets/images/voxlog-workspace.png`：VoxLog 公開專案介面圖，內容為範例逐字稿。
 - `scripts/cases.mjs`：三個案例的背景、角色、證據、取捨及導覽內容。
 - `scripts/render-cases.mjs`：產生三個靜態案例頁。修改內容後執行 build；不要直接修改生成頁。
-- `assets/site.css`、`assets/case.css`：共用視覺系統與案例版型。
+- `scripts/identity.mjs` 提供共用導覽與主視覺，建置時寫入各頁的 header 和 art 註解區段。
 - `assets/case.js`：案例步驟切換與範例問句複製。
 - `assets/demo-guide.js`、`assets/demo-shell.css`：既有原型的返回導覽、直接定位與小螢幕調整。
 - 原型保留 `platform.html`、`hr-service-desk.html`、`org-chart.html`、`talent-radar.html` 原檔名與合作署名。

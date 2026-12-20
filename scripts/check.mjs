@@ -84,3 +84,14 @@ for(const page of ['pmo-intake.html','project-dashboard.html','voxlog.html','hr-
  assert(html.includes('class="case-hero-band"')&&html.includes('assets/editorial.css?v='),`${page}: missing shared reading canvas`);
 }
 console.log('PASS: withdrawn resume absent and all six case reading layouts.');
+
+// The static markup remains usable when the visitor disables scripts.
+for (const page of ['index.html','pmo-intake.html','project-dashboard.html','voxlog.html','genbi.html','hr-case.html','talent-case.html']) {
+ const html=await readFile(resolve(root,page),'utf8');
+ assert.equal(html,await readFile(page,'utf8'),page+' differs from the Pages source');
+ assert(html.includes('data-theme="B"') && html.includes('src="assets/theme.js"'),page+' missing default theme');
+ assert(html.includes('data-choice="A" aria-pressed="false"') && html.includes('data-choice="B" aria-pressed="true"'),page+' missing accessible theme controls');
+ assert(html.includes('class="kl-brand" href="index.html"') && html.includes('class="kl-art"'),page+' missing Kamiyu Lab identity');
+ assert.equal((html.match(/<h1\b/g)||[]).length,1,page+' must have one heading');
+}
+console.log('PASS: profile and six cases use both Kamiyu Lab themes with static navigation.');

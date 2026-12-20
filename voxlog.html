@@ -1,10 +1,35 @@
 <!doctype html>
 <html lang="zh-Hant">
-<head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><title>VoxLog 語音轉文字與 AI 摘要工具｜Kris Lu</title><meta name="description" content="VoxLog 是 macOS 與 Windows 桌面工具，整合本機語音辨識、逐字稿編輯、AI 校正、會議摘要與 SRT 字幕匯出。查看介面、設計與安裝說明。"><meta name="theme-color" content="#0a1226"><link rel="stylesheet" href="assets/portfolio.css?v=fd9d15b4d1"><link rel="stylesheet" href="assets/editorial.css?v=0a0661180a"></head>
-<body class="case-page"><a class="skip" href="#main">跳至主要內容</a>
-<header class="header"><a class="brand" href="index.html">Kris Lu<span>.</span></a><nav aria-label="作品導覽"><a href="index.html#work">所有作品</a><a href="#install">安裝說明</a><a href="index.html#contact">聯絡 ↗</a></nav></header>
-<main id="main"><div class="case-hero-band">
-<section class="detail-hero wrap"><a class="back-link" href="index.html#work">← 回作品集</a><h1>VoxLog<br>讓錄音成為可用的文字。</h1><p class="lead">從語音辨識到逐字稿編輯、AI 校正與會議摘要，把分散的處理步驟整合在一個桌面工作區。</p><div class="actions"><a class="button primary" href="#install">查看安裝方式 ↓</a><a class="inline-link" href="https://github.com/Kamiyu94/VoxLog" target="_blank" rel="noopener noreferrer">GitHub 原始碼 ↗</a></div><p class="small">macOS／Windows 桌面專案 · Python / PySide6 · AI 協作開發</p></section></div><div class="case-reading wrap">
+<head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><title>VoxLog 語音轉文字與 AI 摘要工具｜Kris Lu</title><meta name="description" content="VoxLog 是 macOS 與 Windows 桌面工具，整合本機語音辨識、逐字稿編輯、AI 校正、會議摘要與 SRT 字幕匯出。查看介面、設計與安裝說明。"><meta name="theme-color" content="#0a1226"><link rel="stylesheet" href="assets/editorial.css?v=e79f714e43"></head>
+<body class="case-page" data-theme="B">
+<!--header--><script src="assets/theme.js"></script>
+<a class="skip" href="#main">跳至主要內容</a>
+<nav id="top" class="kl-nav" aria-label="主導覽">
+<div class="kl-wrap">
+<a class="kl-brand" href="index.html" aria-label="Kamiyu Lab Kris Lu首頁"><svg viewBox="0 0 45 34" aria-hidden="true"><path fill="#296af6" d="M0 33 11 1H22L11 33Z"/><path fill="#ec3946" d="M17 17 33 1H45L28 17 36 33H24Z"/><path fill="var(--gold)" d="M0 1H7L4 10H0Z"/></svg>Kamiyu Lab<small>Kris Lu</small></a>
+<div class="kl-links"><a href="index.html#experience">工作經驗</a><a href="index.html#approach">我的強項</a><a href="index.html#work">作品集</a><a href="index.html#contact">聯絡我</a></div>
+<div class="kl-themes" role="group" aria-label="選擇網站配色">
+<button type="button" data-choice="A" aria-pressed="false" title="A 經典藍白">
+<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><circle cx="12" cy="12" r="4"/><path d="M12 2v2m0 16v2M2 12h2m16 0h2M5 5l1.5 1.5m11 11L19 19M5 19l1.5-1.5m11-11L19 5"/></svg>經典藍白</button>
+<button type="button" data-choice="B" aria-pressed="true" title="B 深夜儀表">
+<svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M21.5 14A10 10 0 0 1 10 2.5 10 10 0 1 0 21.5 14Z"/></svg>深夜儀表</button>
+</div>
+</div>
+</nav>
+<!--/header-->
+
+<main id="main"><div class="case-hero-band"><!--art--><svg class="kl-art" viewBox="0 0 500 270" preserveAspectRatio="none" aria-hidden="true">
+<path fill="var(--blue)" d="M0 270 170 0H500V270Z"/>
+<path fill="#0c1d36" d="M120 270 330 0H500V270Z"/>
+<path fill="#fbfdff" d="M42 270 288 0H415L178 225H241L199 270Z"/>
+<path fill="#a5bbda" d="M60 270 313 0H336L91 270Z"/>
+<path fill="var(--red)" d="M205 203 428 0H500V28L304 203Z"/>
+<path fill="#3562ca" d="M326 203 500 50V96L378 203Z"/>
+<path fill="var(--gold)" d="M412 162H434L399 203H378ZM447 162H469L434 203H413ZM425 153L500 110V133L462 153Z"/>
+<path fill="none" stroke="#fff" opacity=".66" d="M281 241H450L500 188M147 134H99L52 185M270 234V248M277 234V248"/>
+</svg>
+<!--/art-->
+<section class="detail-hero wrap"><a class="back-link" href="index.html#work">← 回作品集</a><p class="eyebrow">VoxLog</p><h1>開完會，怎麼快速<br>整理出逐字稿？</h1><p class="lead">我做了 VoxLog，讓錄音在自己的電腦上轉成文字。可以直接校對、搜尋和匯出字幕，也可以選用 AI 整理會議摘要。</p><div class="actions"><a class="button primary" href="#install">查看安裝方式 ↓</a><a class="inline-link" href="https://github.com/Kamiyu94/VoxLog" target="_blank" rel="noopener noreferrer">GitHub 原始碼 ↗</a></div><p class="small">macOS／Windows 桌面專案 · Python / PySide6 · AI 協作開發</p></section></div><div class="case-reading wrap">
 <figure class="detail-image"><img src="assets/images/voxlog-workspace.png" alt="VoxLog 實際逐字稿工作區，展示範例文字、搜尋、AI 校正、摘要及 SRT 匯出按鈕" width="1856" height="1374"><figcaption>實際桌面介面，使用範例逐字稿。此頁為作品介紹，轉錄需在電腦安裝後執行。</figcaption></figure>
 <section class="detail-grid" aria-label="VoxLog 設計重點">
 <article><p class="eyebrow">01 / THE PROBLEM</p><h2>轉成文字，只完成了一半。</h2><p>錄音轉出逐字稿後，通常還需要找片段、修正辨識結果、整理摘要與製作字幕。VoxLog 把這些後續工作放進同一個工作區。</p></article>
